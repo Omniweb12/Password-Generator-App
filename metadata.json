@@ -1,0 +1,5 @@
+{
+  "name": "C Password Generator app",
+  "description": "A professional, cryptographically secure password generator with AI-powered passphrase capabilities.",
+  "requestFramePermissions": []
+}
