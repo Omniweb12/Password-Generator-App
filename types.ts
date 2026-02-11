@@ -1,3 +1,4 @@
+
 export interface PasswordOptions {
   length: number;
   uppercase: boolean;
@@ -20,3 +21,5 @@ export interface PasswordHistoryItem {
 }
 
 export type GenerationMode = 'standard' | 'ai';
+
+export type Language = 'en' | 'ro';
